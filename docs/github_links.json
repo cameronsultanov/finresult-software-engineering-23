@@ -1,0 +1,95 @@
+{
+  "repository": "https://github.com/cameronsultanov/finresult-software-engineering-23",
+  "board": "https://github.com/users/cameronsultanov/projects/1",
+  "release": "https://github.com/cameronsultanov/finresult-software-engineering-23/releases/tag/v1.0.0",
+  "pull_requests": [
+    "https://github.com/cameronsultanov/finresult-software-engineering-23/pull/1",
+    "https://github.com/cameronsultanov/finresult-software-engineering-23/pull/14",
+    "https://github.com/cameronsultanov/finresult-software-engineering-23/pull/15"
+  ],
+  "release_commit": "3a4ddf963fc41ab0c557ef1c172f8651287da068",
+  "tags": [
+    {
+      "name": "baseline-0.1",
+      "sha": "5f86f23eb3850d7830404edfdec5508ecb4776a8",
+      "type": "tag",
+      "url": "https://api.github.com/repos/cameronsultanov/finresult-software-engineering-23/git/tags/5f86f23eb3850d7830404edfdec5508ecb4776a8"
+    },
+    {
+      "name": "requirements-1.0",
+      "sha": "9c326f75511d744176ef3324a305719ed8923851",
+      "type": "tag",
+      "url": "https://api.github.com/repos/cameronsultanov/finresult-software-engineering-23/git/tags/9c326f75511d744176ef3324a305719ed8923851"
+    },
+    {
+      "name": "v1.0.0",
+      "sha": "829eeac6a2ad8fcea341ce93b7f55a190da62f13",
+      "type": "tag",
+      "url": "https://api.github.com/repos/cameronsultanov/finresult-software-engineering-23/git/tags/829eeac6a2ad8fcea341ce93b7f55a190da62f13"
+    }
+  ],
+  "issues": [
+    {
+      "id": "US01",
+      "number": 2,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/2"
+    },
+    {
+      "id": "US02",
+      "number": 7,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/7"
+    },
+    {
+      "id": "US03",
+      "number": 9,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/9"
+    },
+    {
+      "id": "US04",
+      "number": 4,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/4"
+    },
+    {
+      "id": "US05",
+      "number": 5,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/5"
+    },
+    {
+      "id": "US06",
+      "number": 10,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/10"
+    },
+    {
+      "id": "US07",
+      "number": 8,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/8"
+    },
+    {
+      "id": "US08",
+      "number": 6,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/6"
+    },
+    {
+      "id": "US09",
+      "number": 3,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/3"
+    },
+    {
+      "id": "US10",
+      "number": 13,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/13"
+    },
+    {
+      "id": "US11",
+      "number": 12,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/12"
+    },
+    {
+      "id": "US12",
+      "number": 11,
+      "url": "https://github.com/cameronsultanov/finresult-software-engineering-23/issues/11"
+    }
+  ],
+  "ci": "https://github.com/cameronsultanov/finresult-software-engineering-23/actions/runs/50658889754",
+  "elms_uploaded": false
+}
