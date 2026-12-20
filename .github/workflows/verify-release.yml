@@ -1,0 +1,34 @@
+name: Verify and publish educational release
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m unittest discover -s tests -v
+  release:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: |
+          git config user.name 'Kamron Sultanov'
+          git config user.email '79001427+cameronsultanov@users.noreply.github.com'
+          git tag -a baseline-0.1 1662c465fa65f43f6d8442fb52d4ea4a3c9c56fa -m 'Initial educational configuration baseline'
+          git tag -a requirements-1.0 4fa601130e66137ea091b0dc8c8313636a30dba4 -m 'Requirements, models and quality criteria baseline'
+          git tag -a v1.0.0 -m 'FinResult educational release 1.0.0'
+          git push origin refs/tags/baseline-0.1 refs/tags/requirements-1.0 refs/tags/v1.0.0
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create v1.0.0 --verify-tag --title 'FinResult v1.0.0 — учебная версия' --notes-file CHANGELOG.md docs/01_practical.pdf docs/02_practical.pdf docs/03_practical.pdf docs/04_practical.pdf docs/05_practical.pdf docs/06_practical.pdf docs/07_practical.pdf docs/08_practical.pdf docs/09_practical.pdf docs/10_practical.pdf docs/11_practical.pdf docs/project_calculations.xlsx
